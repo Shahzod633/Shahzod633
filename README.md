@@ -13,10 +13,10 @@
 
 | Area | Tools |
 |---|---|
-| **Languages** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust,ts,js,cs,py&theme=dark"><img height="40" alt="Rust, TypeScript, JavaScript, C#, Python" src="https://skillicons.dev/icons?i=rust,ts,js,cs,py&theme=light"></picture> |
-| **Frontend and 3D** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,vite,tailwind,threejs,blender&theme=dark"><img height="40" alt="React, Vite, Tailwind CSS, Three.js, Blender" src="https://skillicons.dev/icons?i=react,vite,tailwind,threejs,blender&theme=light"></picture> |
-| **Backend and desktop** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=dotnet,nodejs,tauri&theme=dark"><img height="40" alt=".NET, Node.js, Tauri" src="https://skillicons.dev/icons?i=dotnet,nodejs,tauri&theme=light"></picture> |
-| **Data and infrastructure** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,sqlite,cloudflare,docker,linux&theme=dark"><img height="40" alt="PostgreSQL, SQLite, Cloudflare, Docker, Linux" src="https://skillicons.dev/icons?i=postgres,sqlite,cloudflare,docker,linux&theme=light"></picture> |
+| **Languages** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust%2Cts%2Cjs%2Ccs%2Cpy&theme=dark"><img height="40" alt="Rust, TypeScript, JavaScript, C#, Python" src="https://skillicons.dev/icons?i=rust%2Cts%2Cjs%2Ccs%2Cpy&theme=light"></picture> |
+| **Frontend and 3D** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cvite%2Ctailwind%2Cthreejs%2Cblender&theme=dark"><img height="40" alt="React, Vite, Tailwind CSS, Three.js, Blender" src="https://skillicons.dev/icons?i=react%2Cvite%2Ctailwind%2Cthreejs%2Cblender&theme=light"></picture> |
+| **Backend and desktop** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=dotnet%2Cnodejs%2Ctauri&theme=dark"><img height="40" alt=".NET, Node.js, Tauri" src="https://skillicons.dev/icons?i=dotnet%2Cnodejs%2Ctauri&theme=light"></picture> |
+| **Data and infrastructure** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres%2Csqlite%2Ccloudflare%2Cdocker%2Clinux&theme=dark"><img height="40" alt="PostgreSQL, SQLite, Cloudflare, Docker, Linux" src="https://skillicons.dev/icons?i=postgres%2Csqlite%2Ccloudflare%2Cdocker%2Clinux&theme=light"></picture> |
 
 Also: ASP.NET Core, EF Core, Axum, Cloudflare Workers, D1 and Workers AI, Telegram Mini Apps, GSAP.
 
